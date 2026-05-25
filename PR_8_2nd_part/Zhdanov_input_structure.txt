@@ -1,0 +1,10 @@
+Toyota / Red / A123BC / 2015 / Ivanov 
+BMW / Black / B456CD / 2018 / Petrov 
+Mercedes / White / C789DE / 2017 / Sidorov 
+Audi / Blue / D012FG / 2016 / Smirnov 
+Kia / Gray / E345HI / 2019 / Fedorov 
+Lada / Silver / F678JK / 2012 / Pavlov 
+Ford / Green / G901LM / 2014 / Orlov 
+Nissan / Red / H234NO / 2018 / Lebedev 
+Hyundai / White / I567PQ / 2020 / Volkov 
+Volkswagen / Black / J890RS / 2016 / Morozov 
